@@ -1,0 +1,14 @@
+{
+  "description": "Nederlandstalige vaardigheden voor tekst, ontwerp en code.",
+  "name": "jason-skills-nl",
+  "owner": {
+    "name": "Jasonmohab-ali"
+  },
+  "plugins": [
+    {
+      "name": "anti-slop-nl",
+      "source": "./",
+      "description": "Zeven Nederlandse skills voor tekst, ontwerp, mobiel, toegankelijkheid, beeldvergelijking en code."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "anti-slop-nl",
+  "version": "1.0.0",
+  "description": "Zeven Nederlandse skills voor tekst, ontwerp, mobiel, toegankelijkheid, beeldvergelijking en code.",
+  "author": {
+    "name": "Jasonmohab-ali"
+  },
+  "repository": "https://github.com/Jasonmohab-ali/anti-slop-nl",
+  "license": "MIT"
+}

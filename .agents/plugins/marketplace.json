@@ -1,0 +1,16 @@
+{
+  "name": "jason-skills-nl",
+  "plugins": [
+    {
+      "name": "anti-slop-nl",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
