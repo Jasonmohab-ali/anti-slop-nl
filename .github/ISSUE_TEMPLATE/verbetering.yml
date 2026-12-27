@@ -1,0 +1,14 @@
+name: Verbetering voorstellen
+description: Deel een voorbeeld waarmee we een instructie of test kunnen verbeteren.
+body:
+  - type: textarea
+    id: taak
+    attributes:
+      label: Welke opdracht wil je beter uitvoeren?
+      description: Geef een geanonimiseerd voorbeeld en de gewenste uitkomst.
+    validations:
+      required: true
+  - type: textarea
+    id: grens
+    attributes:
+      label: Wanneer moet de skill juist niets veranderen?

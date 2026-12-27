@@ -20,7 +20,14 @@ Een goede uitkomst is ‘Zorg dat uw betaling uiterlijk op 3 mei bij ons binnen 
 
 ## Installeren
 
-Kloon de repository met een GitHub-account dat toegang heeft. Voer de opdrachten voor je eigen programma uit vanuit de hoofdmap van de lokale kopie. Bewaar die map voor updates.
+[Gebruik als GitHub-template](https://github.com/Jasonmohab-ali/anti-slop-nl/generate) om een eigen versie te onderhouden. Voor gewoon gebruik volstaat een lokale kopie.
+
+```sh
+git clone https://github.com/Jasonmohab-ali/anti-slop-nl.git
+cd anti-slop-nl
+```
+
+Voer de opdrachten voor je eigen programma uit vanuit de hoofdmap van de lokale kopie. Bewaar die map voor updates.
 
 ### Codex
 
@@ -37,6 +44,10 @@ claude plugin install anti-slop-nl@jason-skills-nl
 ```
 
 Open daarna een nieuwe sessie. Vraag bijvoorbeeld om de skill anti-slop-tekst-nl te gebruiken. Kies één installatiemethode per programma om dubbele vermeldingen te voorkomen.
+
+### Automatisch gebruiken
+
+De beschrijvingen helpen de agent om per opdracht de juiste skill te kiezen. Test in een nieuwe sessie met ‘Maak deze e-mail korter zonder de voorwaarden te veranderen’. Voor expliciete projectregels kun je het gemarkeerde blok uit [AGENTS.md](AGENTS.md) of [CLAUDE.md](CLAUDE.md) toevoegen aan het overeenkomstige bestand van je project. Pas het pad aan naar de geïnstalleerde skills. Laat bestaande regels staan.
 
 ### Andere agents
 

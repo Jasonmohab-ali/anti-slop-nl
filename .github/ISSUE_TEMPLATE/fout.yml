@@ -1,0 +1,23 @@
+name: Fout melden
+description: Een skill kiest de verkeerde taak, verandert de betekenis of werkt niet.
+body:
+  - type: textarea
+    id: omgeving
+    attributes:
+      label: Welke skill en welk programma gebruikte je?
+      placeholder: anti-slop-tekst-nl in Claude Code
+    validations:
+      required: true
+  - type: textarea
+    id: voorbeeld
+    attributes:
+      label: Hoe kunnen we dit herhalen?
+      description: Gebruik fictieve gegevens. Laat tokens, klantgegevens en privébestanden weg.
+    validations:
+      required: true
+  - type: textarea
+    id: verschil
+    attributes:
+      label: Wat gebeurde er en wat verwachtte je?
+    validations:
+      required: true
