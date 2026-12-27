@@ -1,6 +1,73 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/antislop-banner.png">
+  <img src="assets/antislop-banner-light.png" alt="Anti Slop" width="100%">
+</picture>
+
 # Anti-slop NL
 
 Zeven Nederlandstalige skills voor Codex, Claude Code en andere agents die SKILL.md lezen. Gebruik ze samen voor een productreview of kies één skill voor een concrete klus.
+
+## Voor en na
+
+[Website](assets/gifs/website.gif) · [Tekst](assets/gifs/tekst.gif) · [Toegankelijkheid](assets/gifs/toegankelijkheid.gif) · [Mobiel](assets/gifs/mobiel.gif) · [Code](assets/gifs/code.gif)
+
+De vijf gifjes tonen eerst het origineel en na twee seconden de bewerking. Ze stoppen vanzelf. De beelden komen uit [Anti Slop van Miqdad Badjuber](https://github.com/miqdadbadjuber/anti-slop/tree/bf84720b8e00e0c04f94825844440314ef4794f4/assets). De tekst in de beelden is Engels. Dit zijn voorbeelden uit het oorspronkelijke project.
+
+### Website
+
+De tweede versie combineert de kwaliteitscontrole met ontwerpkeuzes uit `DESIGN.md`. Bekijk ook de twee tussenstappen om het verschil te zien.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/compare/ui/w-all.webp">
+  <img src="assets/gifs/website.gif" alt="De landingspagina wisselt van een nagebootste terminal naar een geïllustreerde voorpagina." width="100%">
+</picture>
+
+| Voor | Na |
+| --- | --- |
+| [![Een landingspagina met een verzonnen snelheidsclaim in een terminal.](assets/compare/ui/without.webp)](assets/compare/ui/without.webp) | [![Een illustratie over de hele breedte met één kop en navigatie voor dit product.](assets/compare/ui/w-all.webp)](assets/compare/ui/w-all.webp) |
+| Een landingspagina met een verzonnen snelheidsclaim in een terminal. | Een illustratie over de hele breedte met één kop en navigatie voor dit product. |
+
+[Bekijk de gif voor website](assets/gifs/website.gif)
+
+| Alleen Anti Slop | Alleen de ontwerpregels |
+| --- | --- |
+| [![Eenvoudige donkere pagina zonder verzonnen cijfers.](assets/compare/ui/w-antislop.webp)](assets/compare/ui/w-antislop.webp) | [![Pagina met een grote foto en een onbewezen rendementsclaim.](assets/compare/ui/w-design.webp)](assets/compare/ui/w-design.webp) |
+
+### Tekst
+
+| Voor | Na |
+| --- | --- |
+| [![Een aankondiging vol hoofdletters, emoji’s en superlatieven.](assets/compare/copywriting/before.png)](assets/compare/copywriting/before.png) | [![Dezelfde aankondiging in gewone zinnen met een concrete boodschap.](assets/compare/copywriting/after.png)](assets/compare/copywriting/after.png) |
+| Een aankondiging vol hoofdletters, emoji’s en superlatieven. | Dezelfde aankondiging in gewone zinnen met een concrete boodschap. |
+
+[Bekijk de gif voor tekst](assets/gifs/tekst.gif)
+
+### Toegankelijkheid
+
+| Voor | Na |
+| --- | --- |
+| [![Een inlogformulier met bleke labels en een rond keuzerondje.](assets/compare/human/before.png)](assets/compare/human/before.png) | [![Donkere labels, een selectievakje, onderstreepte links en een duidelijke inlogknop.](assets/compare/human/after.png)](assets/compare/human/after.png) |
+| Een inlogformulier met bleke labels en een rond keuzerondje. | Donkere labels, een selectievakje, onderstreepte links en een duidelijke inlogknop. |
+
+[Bekijk de gif voor toegankelijkheid](assets/gifs/toegankelijkheid.gif)
+
+### Mobiel
+
+| Voor | Na |
+| --- | --- |
+| [![Een dashboard met een afgebroken kop en een tabel die buiten het scherm valt.](assets/compare/layoutmobile/before.png)](assets/compare/layoutmobile/before.png) | [![Het dashboard in één kolom met een ringdiagram en gestapelde balken.](assets/compare/layoutmobile/after.png)](assets/compare/layoutmobile/after.png) |
+| Een dashboard met een afgebroken kop en een tabel die buiten het scherm valt. | Het dashboard in één kolom met een ringdiagram en gestapelde balken. |
+
+[Bekijk de gif voor mobiel](assets/gifs/mobiel.gif)
+
+### Code
+
+| Voor | Na |
+| --- | --- |
+| [![Python met decoratieve scheidingslijnen en commentaar dat de code herhaalt.](assets/compare/code/before.png)](assets/compare/code/before.png) | [![Dezelfde code met alleen de toelichting die informatie toevoegt.](assets/compare/code/after.png)](assets/compare/code/after.png) |
+| Python met decoratieve scheidingslijnen en commentaar dat de code herhaalt. | Dezelfde code met alleen de toelichting die informatie toevoegt. |
+
+[Bekijk de gif voor code](assets/gifs/code.gif)
 
 ## Probeer dit
 

@@ -11,6 +11,11 @@
   "interface": {
     "displayName": "Anti-slop NL",
     "shortDescription": "Schrijf helder Nederlands en verbeter interfaces en code.",
-    "category": "Productivity"
+    "category": "Productivity",
+    "composerIcon": "./assets/profile.png",
+    "logo": "./assets/profile.png",
+    "screenshots": [
+      "./assets/compare/ui/w-all.webp"
+    ]
   }
 }
