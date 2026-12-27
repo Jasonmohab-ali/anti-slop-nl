@@ -3,9 +3,51 @@
   <img src="assets/antislop-banner-light.png" alt="Anti Slop" width="100%">
 </picture>
 
+<div align="center">
+
 # Anti-slop NL
 
-Zeven Nederlandstalige skills voor Codex, Claude Code en andere agents die SKILL.md lezen. Gebruik ze samen voor een productreview of kies één skill voor een concrete klus.
+**Zeven Nederlandse skills voor Codex en Claude Code. Controleer wat een herschrijving verandert, test een website en houd codecommentaar bruikbaar.**
+
+[![Tests van de Nederlandse skills](https://github.com/Jasonmohab-ali/anti-slop-nl/actions/workflows/skills.yml/badge.svg)](https://github.com/Jasonmohab-ali/anti-slop-nl/actions/workflows/skills.yml)
+[![MIT-licentie](https://img.shields.io/badge/licentie-MIT-0f7a5a)](LICENSE)
+[![Codex](https://img.shields.io/badge/Codex-7_skills-151515)](#codex)
+[![Claude Code](https://img.shields.io/badge/Claude_Code-7_skills-a84020)](#claude-code)
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/demo.png">
+  <img src="docs/images/demo.gif" width="840" alt="De tekstcontrole meldt dat het woord tot is verdwenen. Tot 30% korting is veranderd in een vaste korting van 30%.">
+</picture>
+
+[Snelstart](#snelstart) · [Voorbeelden](#voor-en-na) · [Werking](#hoe-het-werkt) · [Installatie](#installeren) · [Veelgestelde vragen](#veelgestelde-vragen) · [Made by](#made-by)
+
+</div>
+
+## Snelstart
+
+Installeer het pakket in [Codex](#codex) of [Claude Code](#claude-code) vanuit je [lokale kopie](#installeren). Probeer daarna deze opdracht in een nieuwe sessie.
+
+> Controleer of mijn aanbod hetzelfde blijft. In de offerte staat ‘Je bespaart tot 30% per jaar.’ Op de website staat ‘Je bespaart 30% per jaar.’ Welke woorden moet ik terugzetten?
+
+Het woord **tot** maakt van 30% een bovengrens. De demo toont de echte melding van het lokale controlescript. [Bekijk de stilstaande versie](docs/images/demo.png) of [oefen met een betaalverzoek op AI Buildprint](https://aibuildprint.nl/gratis/skills/pakketten/anti-slop-nl).
+
+## Hoe het werkt
+
+De agent kiest op basis van je opdracht welke instructies relevant zijn. Bij een website kunnen meerdere skills samenwerken. Een losse tekstcontrole heeft geen browser nodig.
+
+```mermaid
+flowchart TD
+    A["Je opdracht"] --> B["Codex of Claude Code"]
+    B --> C["Tekst en voorwaarden"]
+    B --> D["Ontwerp, mobiel en toegankelijkheid"]
+    B --> E["Codecommentaar"]
+    B --> F["Beeldvergelijking"]
+    C --> G["Vergelijk het resultaat met de bron"]
+    D --> G
+    E --> G
+    F --> G
+    G --> H["Verbeterde versie of beoordeling"]
+```
 
 ## Voor en na
 
@@ -134,6 +176,83 @@ De tekstcontrole meldt onder meer gewijzigde bedragen, voorbehouden en gemengde 
 
 Voor optionele beeldmetingen staan de pakketten in [requirements.txt](skills/anti-slop-pixel-nl/requirements.txt). Gebruik een aparte Python-omgeving. De meegeleverde meetprogramma’s hebben deels Engelstalige uitvoer.
 
-## Herkomst
+## Status
+
+De tests controleren onder meer de zeven skillmappen, wijzigingen in bedragen en voorwaarden en negen contrastvoorbeelden. Bekijk de [laatste testrun](https://github.com/Jasonmohab-ali/anti-slop-nl/actions/workflows/skills.yml). De tests meten niet hoe vaak een agent zelfstandig de juiste skill kiest.
+
+## Veelgestelde vragen
+
+<details>
+<summary>Moet ik alle zeven skills installeren?</summary>
+
+Je kunt ook één map uit [skills](skills) kopiëren naar de skillmap van je agent. Neem de hele map mee zodat eventuele controlescripts beschikbaar blijven.
+
+</details>
+
+<details>
+<summary>Moet ik de naam van de skill steeds noemen?</summary>
+
+De agent kan zelf kiezen. Met de [projectregels](#automatisch-gebruiken) maak je die keuze expliciet. Noem de naam als je één specifieke controle wilt afdwingen.
+
+</details>
+
+<details>
+<summary>Heb ik Python nodig?</summary>
+
+De schrijfinstructies werken zonder Python. Voor de lokale tekstcontrole en contrastmeting heb je Python 3 nodig. De beeldvergelijking gebruikt extra pakketten.
+
+</details>
+
+<details>
+<summary>Herkent de tekstcontrole elke betekenisverandering?</summary>
+
+Nee. Als je in twee zinnen de prijzen verwisselt, staan dezelfde bedragen nog in de tekst. Controleer daarom per product of de juiste prijs erbij staat.
+
+</details>
+
+<details>
+<summary>Blijven mijn teksten lokaal?</summary>
+
+Het script controle.py leest twee lokale bestanden en drukt de verschillen af. Wat je met een AI-agent deelt, valt onder de instellingen van die agent. Gebruik fictieve gegevens om te oefenen.
+
+</details>
+
+<details>
+<summary>Hoe kan ik de Nederlandse en Engelse variant naast elkaar gebruiken?</summary>
+
+Kies voor een Nederlandse opdracht bijvoorbeeld anti-slop-tekst-nl. Vermijd dubbele instructies door in je projectregels aan te geven welke variant voorrang krijgt.
+
+</details>
+
+<details>
+<summary>Mag ik deze skills aanpassen voor mijn bedrijf?</summary>
+
+Ja. Bewaar de [MIT-licentie](LICENSE), de auteursrechtvermeldingen en de licenties bij de meegeleverde onderdelen. Gebruik de [GitHub-template](https://github.com/Jasonmohab-ali/anti-slop-nl/generate) voor een eigen kopie.
+
+</details>
+
+## Meewerken
+
+Ken je een zin die de controle ten onrechte goedkeurt? [Meld een voorbeeld](https://github.com/Jasonmohab-ali/anti-slop-nl/issues/new/choose) met fictieve gegevens. In de [bijdragegids](CONTRIBUTING.md) staat hoe je zelf een test toevoegt.
+
+## Made by
+
+[Jason Mohab-Ali](https://jasonmohabali.nl) maakte de Nederlandse bewerking en de lokale tekstcontrole. Op [AI Buildprint](https://aibuildprint.nl/gratis) vind je meer Nederlandstalige oefeningen.
+
+<a href="https://jasonmohabali.nl"><img src="docs/images/buttons/website.gif" height="44" alt="Website van Jason Mohab-Ali"></a>
+<a href="https://www.youtube.com/@jasonmohabali"><img src="docs/images/buttons/youtube.gif" height="44" alt="YouTube"></a>
+<a href="https://www.instagram.com/jasonmohabali/"><img src="docs/images/buttons/instagram.gif" height="44" alt="Instagram"></a>
+<a href="https://www.linkedin.com/in/jasonmohab-ali/"><img src="docs/images/buttons/linkedin.gif" height="44" alt="LinkedIn"></a>
+<a href="https://www.tiktok.com/@jason.mohabali"><img src="docs/images/buttons/tiktok.gif" height="44" alt="TikTok"></a>
+<a href="https://www.threads.com/@jasonmohabali"><img src="docs/images/buttons/threads.gif" height="44" alt="Threads"></a>
+<a href="https://aibuildprint.nl"><img src="docs/images/buttons/ai-buildprint.gif" height="44" alt="AI Buildprint"></a>
+
+Vind je dit pakket handig? Geef het een ster op GitHub.
+
+<a href="https://github.com/Jasonmohab-ali/anti-slop-nl"><img src="docs/images/buttons/star.gif" height="44" alt="Geef Anti-slop NL een ster op GitHub"></a>
+
+## Herkomst en licentie
+
+De acht geanimeerde knoppen komen uit [Prestige Player](https://github.com/Jasonmohab-ali/prestige-player/tree/19089468296e0072b0b9763d2d3505a757aea66a/docs/images/buttons). De [bijbehorende MIT-licentie](docs/images/buttons/LICENSE) is meegeleverd.
 
 Nederlandse bewerking van [Anti Slop 4.1.9 van Miqdad Badjuber](https://github.com/miqdadbadjuber/anti-slop/tree/bf84720b8e00e0c04f94825844440314ef4794f4) onder de [MIT-licentie](LICENSE). De instructies zijn ingekort en herschreven met Nederlandse voorbeelden. De pixelhulpmiddelen zijn overgenomen, de contrasttest gebruikt een apart gegevensbestand. De oorspronkelijke CLI en MCP-server zijn niet inbegrepen.
