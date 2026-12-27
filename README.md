@@ -256,3 +256,23 @@ Vind je dit pakket handig? Geef het een ster op GitHub.
 De acht geanimeerde knoppen komen uit [Prestige Player](https://github.com/Jasonmohab-ali/prestige-player/tree/19089468296e0072b0b9763d2d3505a757aea66a/docs/images/buttons). De [bijbehorende MIT-licentie](docs/images/buttons/LICENSE) is meegeleverd.
 
 Nederlandse bewerking van [Anti Slop 4.1.9 van Miqdad Badjuber](https://github.com/miqdadbadjuber/anti-slop/tree/bf84720b8e00e0c04f94825844440314ef4794f4) onder de [MIT-licentie](LICENSE). De instructies zijn ingekort en herschreven met Nederlandse voorbeelden. De pixelhulpmiddelen zijn overgenomen, de contrasttest gebruikt een apart gegevensbestand. De oorspronkelijke CLI en MCP-server zijn niet inbegrepen.
+
+<!-- jason-projects:start -->
+
+## Meer projecten van Jason Mohab-Ali
+
+<p align="center">
+  <a href="https://aibuildprint.nl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/images/projects/ai-buildprint.png"><img src="docs/images/projects/ai-buildprint.gif" alt="AI Buildprint" height="44"></picture></a>
+  <a href="https://studio.aibuildprint.nl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/images/projects/studio.png"><img src="docs/images/projects/studio.gif" alt="AI Buildprint Studio" height="44"></picture></a>
+  <a href="https://agent.aibuildprint.nl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/images/projects/agent.png"><img src="docs/images/projects/agent.gif" alt="AI Buildprint Agent" height="44"></picture></a>
+  <br>
+  <a href="https://aibuildprint.nl/gratis/mcp"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/images/projects/mcp.png"><img src="docs/images/projects/mcp.gif" alt="AI Buildprint MCP’s" height="44"></picture></a>
+  <a href="https://jasonmohabali.nl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/images/projects/jason.png"><img src="docs/images/projects/jason.gif" alt="Jason Mohab-Ali · jasonmohabali.nl" height="44"></picture></a>
+  <a href="https://jasonmohabali.dev"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/images/projects/servicedesk.png"><img src="docs/images/projects/servicedesk.gif" alt="Servicedesk van Jason Mohab-Ali" height="44"></picture></a>
+  <br>
+  <a href="https://seos.studio"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/images/projects/seos.png"><img src="docs/images/projects/seos.gif" alt="SEOs.studio" height="44"></picture></a>
+  <a href="https://firstreply.nl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/images/projects/firstreply.png"><img src="docs/images/projects/firstreply.gif" alt="FirstReply.nl" height="44"></picture></a>
+  <a href="https://1creation.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/images/projects/1creation.png"><img src="docs/images/projects/1creation.gif" alt="1Creation.app" height="44"></picture></a>
+</p>
+
+<!-- jason-projects:end -->
